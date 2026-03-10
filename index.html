@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Endless Road</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="hud-top">
+      <div class="telemetry-row"><span class="label">Time</span><span id="clock">Day</span></div>
+      <div class="telemetry-row"><span class="label">Weather</span><span id="weather">Clear</span></div>
+      <div class="telemetry-row"><span class="label">Seed</span><span id="seed"></span></div>
+      <div class="hint">W/S throttle | A/D steer | Space brake | Shift boost | R reset</div>
+    </div>
+
+    <div id="dash">
+      <div class="speed-block">
+        <div class="speed-unit">km/h</div>
+        <div class="speed-value"><span id="speed">0</span></div>
+        <div class="meter">
+          <div class="meter-fill speed-fill" id="speed-fill"></div>
+        </div>
+      </div>
+      <div class="nitro-block">
+        <div class="nitro-head">
+          <span>Nitro</span>
+          <span id="nitro">100%</span>
+        </div>
+        <div class="meter">
+          <div class="meter-fill nitro-fill" id="nitro-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="touch-controls" aria-label="Touch controls">
+      <div class="touch-left">
+        <button class="touch-btn" data-control="left">LEFT</button>
+        <button class="touch-btn" data-control="right">RIGHT</button>
+      </div>
+      <div class="touch-right">
+        <button class="touch-btn" data-control="throttle">GO</button>
+        <button class="touch-btn" data-control="brake">BRAKE</button>
+        <button class="touch-btn" data-control="boost">BOOST</button>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
